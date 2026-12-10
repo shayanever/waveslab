@@ -52,8 +52,8 @@ alumni:
   - name: "Alessandro Minutolo, MSc"
     role: "Former Master Student"
     period: "2025 – 2026"
-    next_position: "Researcher in Berlin"
-    linkedin:
+    next_position: ""
+    linkedin: "https://www.linkedin.com/in/alessandro-minutolo-b2539b213/"
 ---
 
 <style>

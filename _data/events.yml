@@ -1,4 +1,7 @@
 upcoming:
+  
+
+past:
   - title: "Seminar & Round Table: Passive Brain-Computer Interfaces in EEG-based Neuroadaptive Systems"
     speaker: "Prof. Selina Wriessnegger (TU Graz) & Dr. Luisa Cacciante (IRCCS San Camillo, Venice) & Prof. Pietro Aricò (Sapienza University)"
     date_time: "November 26, 2026 · 1:30 PM – 4:00 PM"
@@ -7,7 +10,6 @@ upcoming:
     description: "Professor Selina Wriessnegger will give a seminar on passive BCIs in EEG-based neuroadaptive systems, followed by a round table discussion with other two expert guests."
     registration_link: "https://forms.gle/aax6kQ7uC8UQdf6MA"
 
-past:
   - title: "Trieste Next 2026"
     speaker: "WAVESLAB Team"
     date_time: "September 25–27, 2026"
